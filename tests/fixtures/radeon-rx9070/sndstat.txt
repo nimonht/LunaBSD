@@ -1,2 +1,0 @@
-Installed devices:
-pcm0: <ATI R6xx (HDMI)> (play) default

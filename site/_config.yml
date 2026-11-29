@@ -1,0 +1,36 @@
+# LunaBSD's website: Jekyll with the Just the Docs theme, built and published
+# by .github/workflows/pages.yml. The user guide and the documentation pages
+# are not written here: tools/import-docs.py brings them in from
+# lunabsd-setup (README.md, docs/) at every build.
+title: LunaBSD
+description: FreeBSD, ready for your desktop. A desktop distribution of FreeBSD 15 with KDE Plasma, a live USB stick and a graphical installer.
+url: https://nimonht.github.io
+baseurl: /LunaBSD
+lang: en
+
+remote_theme: just-the-docs/just-the-docs@v0.10.1
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+
+color_scheme: luna
+logo: /assets/brand/lunabsd-lockup.svg
+search_enabled: true
+search:
+  heading_level: 3
+  previews: 2
+heading_anchors: true
+back_to_top: true
+back_to_top_text: Back to top
+aux_links:
+  Download: /LunaBSD/download/
+  GitHub: https://github.com/nimonht/LunaBSD
+aux_links_new_tab: false
+footer_content: >-
+  LunaBSD is an independent project, not affiliated with or endorsed by The
+  FreeBSD Foundation. FreeBSD is a registered trademark of The FreeBSD
+  Foundation. <a href="https://github.com/nimonht/LunaBSD/issues/new/choose">Report a problem</a>.
+
+exclude:
+  - Gemfile
+  - Gemfile.lock

@@ -1,8 +1,13 @@
-tests/vm/work/
-__pycache__/
-*.pyc
-iso/work/
-iso/out/
-iso/vm/
-tests/vm/live-work*/
-tests/vm/sb-work*/
+# written by tools/import-docs.py at every build (from lunabsd-setup, lunabsd-branding)
+/site/guide.md
+/site/hardware.md
+/site/dual-boot.md
+/site/secure-boot.md
+/site/troubleshooting.md
+/site/roadmap.md
+/site/assets/images/
+/site/assets/brand/
+# a local build
+/_site/
+/lunabsd-setup/
+/lunabsd-branding/

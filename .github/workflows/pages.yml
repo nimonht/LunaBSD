@@ -1,0 +1,55 @@
+name: Website
+
+# Builds https://nimonht.github.io/LunaBSD/ (site/, Jekyll with the Just the
+# Docs theme) and publishes it. The user guide and the documentation pages
+# come from lunabsd-setup (tools/import-docs.py), so the site is also rebuilt
+# every day and can be rebuilt by hand (Actions > Website > Run workflow).
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * *"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: LunaBSD
+      - uses: actions/checkout@v4
+        with:
+          repository: nimonht/lunabsd-setup
+          path: lunabsd-setup
+      - uses: actions/checkout@v4
+        with:
+          repository: nimonht/lunabsd-branding
+          path: lunabsd-branding
+      - name: Bring in the guide, the docs and the artwork
+        run: python3 LunaBSD/tools/import-docs.py lunabsd-setup lunabsd-branding LunaBSD/site
+      - uses: actions/configure-pages@v5
+      - uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./LunaBSD/site
+          destination: ./_site
+      - uses: actions/upload-pages-artifact@v3
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

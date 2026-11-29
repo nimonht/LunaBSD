@@ -1,0 +1,23 @@
+// The measuring grid of LunaBSD's parchment, square markers, ink rules.
+body {
+  background-image:
+    linear-gradient(#cac5ae 1px, transparent 1px),
+    linear-gradient(90deg, #cac5ae 1px, transparent 1px);
+  background-size: 8px 8px;
+}
+.main-content a:not(.btn) { text-decoration: underline; text-underline-offset: 0.15em; }
+.main-content h1, .main-content h2 { font-weight: 300; letter-spacing: 0.02em; }
+.main-content h2 { border-bottom: 1px solid #454138; padding-bottom: 0.2em; }
+.btn { border-radius: 0; box-shadow: 3px 3px 0 #bab5a1; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; }
+.btn-primary { color: #dcd8c0 !important; }
+.main-content table { box-shadow: 3px 3px 0 #bab5a1; }
+.main-content blockquote { border-left: 4px solid #454138; background: #dcd8c0; padding: 0.6em 1em; }
+.luna-hero { padding: 2rem 0 1rem; }
+.luna-hero img { max-width: 420px; width: 100%; height: auto; }
+.luna-tagline { font-size: 1.6rem !important; font-weight: 300; margin: 0.6rem 0 1rem; }
+.luna-shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+.luna-shots figure { margin: 0; }
+.luna-shots img { width: 100%; height: auto; border: 1px solid #454138; box-shadow: 3px 3px 0 #bab5a1; }
+.luna-shots figcaption { font-size: 0.85rem; color: #58544a; margin-top: 0.3rem; }
+.luna-note { border: 1px solid #5e4a1c; padding: 0.6em 1em; background: #dcd8c0; }
+.luna-note::before { content: "NOTE "; font-weight: 500; letter-spacing: 0.1em; color: #5e4a1c; }

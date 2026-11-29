@@ -1,0 +1,42 @@
+name: Something does not work
+description: A problem with the live USB stick, the installer or an installed LunaBSD
+labels: [problem]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting it. [Troubleshooting](https://nimonht.github.io/LunaBSD/troubleshooting/) may already have the answer.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options:
+        - Live USB stick (trying LunaBSD)
+        - Installer (graphical)
+        - Installer (text, from the boot menu)
+        - Installed LunaBSD
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: computer
+    attributes:
+      label: Computer
+      description: Maker and model (for example a test laptop), and the graphics card if you know it.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead. Messages shown on screen help most.
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Report
+      description: |
+        Live USB stick: attach the newest file from the folder LUNALOGS on the stick ([how](https://nimonht.github.io/LunaBSD/help/#the-report-to-attach)).
+        Installed system: attach the output of `freebsd-setup --report` and the end of `/var/log/freebsd-setup.log`.
+        Drag files here. Addresses and serial numbers are already removed from these reports.

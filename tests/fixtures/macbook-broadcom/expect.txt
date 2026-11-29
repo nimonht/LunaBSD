@@ -1,3 +1,0 @@
-HW_DESKTOP=yes
-HW_LAPTOP=yes
-report:Broadcom Wi-Fi is not supported

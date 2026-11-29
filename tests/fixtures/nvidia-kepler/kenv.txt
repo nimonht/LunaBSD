@@ -1,3 +1,0 @@
-smbios.system.maker="Dell Inc."
-smbios.system.product="OptiPlex 9020"
-smbios.chassis.type="Desktop"
