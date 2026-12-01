@@ -22,7 +22,7 @@ body:
     id: computer
     attributes:
       label: Computer
-      description: Maker and model (for example a test laptop), and the graphics card if you know it.
+      description: Maker and model (as printed on the computer or shown in its firmware setup), and the graphics card if you know it.
     validations:
       required: true
   - type: textarea

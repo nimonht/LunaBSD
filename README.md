@@ -21,10 +21,9 @@ up for your hardware when it arrives. Underneath it is stock FreeBSD:
 FreeBSD's kernel, base system, package repositories and security updates,
 with no patches of its own.
 
-> **0.1 "Crescent" is a preview.** It has run in virtual machines and on one
-> real laptop so far (an ASUS with Intel graphics, where the live KDE Plasma
-> desktop starts). Expect rough edges, and please
-> [report what happens](https://github.com/nimonht/LunaBSD/issues/new/choose)
+> **0.1 "Crescent" is a preview.** It has run in virtual machines and on real
+> hardware so far (the live KDE Plasma desktop starts there). Expect rough
+> edges, and please [report what happens](https://github.com/nimonht/LunaBSD/issues/new/choose)
 > on your computer.
 
 ## Get it
@@ -34,8 +33,8 @@ with no patches of its own.
 2. Write it to a USB stick of 4 GB or more, start the computer from it, and
    try the desktop or install: [user guide](https://nimonht.github.io/LunaBSD/guide/#install).
 
-Is it right for you? FreeBSD supports less hardware and runs less software
-than Linux or Windows: [the comparison](https://nimonht.github.io/LunaBSD/guide/#is-lunabsd-right-for-you).
+Is it right for you? Not every computer and not every program works with
+FreeBSD: [what works and what does not](https://nimonht.github.io/LunaBSD/guide/#is-lunabsd-right-for-you).
 
 Already on FreeBSD 15? One command adds LunaBSD's desktop:
 [without the ISO](https://nimonht.github.io/LunaBSD/guide/#without-the-iso-stock-freebsd-plus-one-command).

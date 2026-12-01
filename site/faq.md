@@ -6,12 +6,12 @@ permalink: /faq/
 
 # Questions and answers
 
-### Is LunaBSD a Linux distribution?
+### What is LunaBSD built on?
 
-No. It is FreeBSD 15 underneath, unchanged: FreeBSD's kernel, base system,
-package repositories and security updates. LunaBSD adds the live USB stick,
-the installer, the setup that turns FreeBSD into a desktop, and small
-services for things desktops expect from Linux.
+FreeBSD 15, unchanged: FreeBSD's kernel, base system, package repositories
+and security updates. LunaBSD adds the live USB stick, the installer, the
+setup that turns FreeBSD into a desktop, and small services for the things a
+desktop needs.
 
 ### Why not install FreeBSD directly?
 
@@ -26,8 +26,8 @@ adds it.
 Start the live USB stick: the installer checks your hardware first and says
 what works, and nothing is written to your disk before its last
 confirmation. Graphics decides most: Intel, AMD Radeon and NVIDIA GTX 750 or
-newer. Details: [Hardware](../hardware/) and the
-[comparison with Linux and Windows](../guide/#is-lunabsd-right-for-you).
+newer. Details: [Hardware](../hardware/) and
+[Is LunaBSD right for you?](../guide/#is-lunabsd-right-for-you).
 
 ### Do I have to turn Secure Boot off?
 
@@ -44,7 +44,7 @@ every start. [Dual boot](../dual-boot/).
 Which Wi-Fi channels may be used depends on the country. The live stick
 reads it from the access points around you; not all of them say. On the
 installer's network page, type your country's two-letter code (for example
-`DE`, `VN`, `US`) next to *Wi-Fi country* and choose *Use*. An installed
+`DE`, `JP`, `US`) next to *Wi-Fi country* and choose *Use*. An installed
 system takes the country from its time zone. Wi-Fi cards that work:
 [Hardware](../hardware/#other-parts).
 
@@ -54,11 +54,12 @@ system takes the country from its time zone. Wi-Fi cards that work:
 update, so a bad update is undone by choosing it in the boot menu.
 [Everyday use](../guide/#everyday-use).
 
-### Can I run Steam, Discord, Flatpak apps?
+### Can I run Steam and other apps?
 
 Steam runs through a compatibility layer: many games work, games with
-anti-cheat do not. Discord, Spotify, Netflix and Zoom work in the browser.
-Flatpak, Snap and AppImage do not exist on FreeBSD.
+anti-cheat do not. Video, music, chat and meeting services work in the
+browser. Self-contained app bundles made for Linux are not available; apps
+come from FreeBSD's packages.
 
 ### Does hibernate work?
 

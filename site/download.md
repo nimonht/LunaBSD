@@ -36,8 +36,8 @@ changed it since. With GitHub's command-line tool:
 ## 2. Write it to a USB stick
 
 A stick of 4 GB or more; everything on it is erased. The
-[guide](../guide/#3-write-the-usb-stick) shows how, on Windows (a USB image writer in DD
-mode, or a USB image writer), macOS and Linux.
+[guide](../guide/#3-write-the-usb-stick) shows how, on Windows (with a USB image
+writer in raw/DD mode), macOS and Linux.
 
 ## 3. Start the computer from it
 

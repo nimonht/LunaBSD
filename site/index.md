@@ -17,9 +17,8 @@ set up for your hardware when it arrives.
 
 [Download](download/){: .btn .btn-primary .mr-2 } [Read the guide](guide/){: .btn .mr-2 } [Is it right for me?](guide/#is-lunabsd-right-for-you){: .btn }
 
-<p class="luna-note">LunaBSD 0.1 "Crescent" is a preview. It has run in virtual machines and on one
-real laptop so far (an ASUS with Intel graphics: the live KDE Plasma desktop
-starts there). Expect rough edges, and please <a href="help/">report what happens</a> on your computer.</p>
+<p class="luna-note">LunaBSD 0.1 "Crescent" is a preview. It has run in virtual machines and on real
+hardware so far (the live KDE Plasma desktop starts there). Expect rough edges, and please <a href="help/">report what happens</a> on your computer.</p>
 
 ## What you get
 
@@ -43,8 +42,8 @@ starts there). Expect rough edges, and please <a href="help/">report what happen
 
 Underneath it is stock FreeBSD: FreeBSD's kernel, base system, package
 repositories and security updates, with no patches of LunaBSD's own.
-FreeBSD supports less hardware and runs less software than Linux or Windows,
-and no distribution can change that: the [comparison](guide/#is-lunabsd-right-for-you)
+Not every computer and not every program works with FreeBSD, and no
+distribution can change that: the [guide](guide/#is-lunabsd-right-for-you)
 says what works and what does not.
 
 ## Pictures
